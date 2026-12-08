@@ -21,14 +21,15 @@ const sections = [
   {
     heading: "What is collected",
     body: [
-      "Only what you type into the enquiry form: your name, your email address, and optionally your company, an indicative budget range, whether you would like a mutual NDA, and the description of your project.",
-      "There is no analytics script, no advertising pixel and no third-party tracker on this site. No cookies are set. Nothing is collected from you unless you choose to submit the form or send an email.",
+      "Only what you type into a form. The enquiry form takes your name, your email address, and optionally your company, an indicative budget range, whether you would like a mutual NDA, and the description of your project. A waitlist on a Lab page (devtom.co/lab) takes your email address, the option you picked, anything you type in the optional field, and the page that linked you there.",
+      "The main site has no analytics script, no advertising pixel and no third-party tracker. Lab pages use Vercel Web Analytics to count visits and waitlist signups per source. It sets no cookies and stores no personal data: visitors are counted with a hash that is discarded after 24 hours. No cookies are set anywhere on this site.",
     ],
   },
   {
     heading: "Why it is collected",
     body: [
-      "To read your enquiry and reply to it. That is the only purpose. Submitting the form does not subscribe you to anything, and your details are not added to a mailing list or a sales sequence.",
+      "To read your enquiry and reply to it. Submitting the enquiry form does not subscribe you to anything, and your details are not added to a mailing list or a sales sequence.",
+      "A waitlist email is used only to tell you whether that product gets built, and to give you access if it does. It is deleted within twelve months if the product is not built.",
     ],
   },
   {
@@ -68,9 +69,10 @@ export default function PrivacyPage() {
           </h1>
 
           <p className="mt-6 leading-relaxed text-muted">
-            This site collects almost nothing. There is no analytics, no
-            advertising and no tracking of any kind. The only information we
-            hold is what you deliberately send us.
+            This site collects almost nothing. There is no advertising, no
+            cookies and no tracking across sites. Lab pages count visits
+            anonymously; beyond that, the only information we hold is what you
+            deliberately send us.
           </p>
 
           <div className="mt-14 space-y-12">
@@ -93,7 +95,7 @@ export default function PrivacyPage() {
 
           <div className="mt-16 border-t border-line pt-8">
             <p className="text-sm text-faint">
-              Last updated 1 September 2026. DevTom d.o.o., Novi Sad, Serbia.
+              Last updated 8 December 2026. DevTom d.o.o., Novi Sad, Serbia.
             </p>
             <Link
               href="/"
