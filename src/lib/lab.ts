@@ -70,7 +70,7 @@ export const experiments: LabExperiment[] = [
       includes: "10 competitor pages, checked weekly, unlimited alerts",
     },
     notYet:
-      "Pricewatch is not built yet. The reading pipeline exists: it already tracks verified pricing for 700+ AI tools on intelligenttools.co. If enough people want it as a product, it ships within a month and the waitlist gets it first.",
+      "Pricewatch is not built yet. The reading pipeline exists: it already tracks verified pricing for 1,500+ AI tools on intelligenttools.co. If enough people want it as a product, it ships within a month and the waitlist gets it first.",
     intents: [
       { value: "pay-19", label: "I would pay $19/month for this today" },
       { value: "pay-less", label: "Useful, but only at a lower price" },
