@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import ExampleAlert from "@/components/ExampleAlert";
 import WaitlistForm from "@/components/WaitlistForm";
 import { experiments, getExperiment } from "@/lib/lab";
 
@@ -28,24 +29,29 @@ export default async function ExperimentPage({ params }: PageProps<"/lab/[slug]"
   if (!experiment) notFound();
 
   return (
-    <article className="mx-auto max-w-4xl">
-      <p className="flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-faint uppercase">
-        <span className="h-px w-8 bg-accent" aria-hidden="true" />
-        {experiment.name} &middot; {experiment.status}
-      </p>
-      <h1 className="mt-6 text-4xl leading-[1.1] font-medium tracking-tight text-balance sm:text-5xl">
-        {experiment.headline}
-      </h1>
-      <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{experiment.subhead}</p>
-      {/* The form sits below the copy on narrow screens; give mobile a way down. */}
-      <a
-        href="#waitlist"
-        className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-background md:hidden"
-      >
-        Join the waitlist <span aria-hidden="true">&darr;</span>
-      </a>
+    <article className="mx-auto max-w-5xl">
+      <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-[1fr_minmax(0,420px)]">
+        <div className="min-w-0">
+          <p className="flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-faint uppercase">
+            <span className="h-px w-8 bg-accent" aria-hidden="true" />
+            {experiment.name} &middot; {experiment.status}
+          </p>
+          <h1 className="mt-6 text-4xl leading-[1.1] font-medium tracking-tight text-balance sm:text-5xl">
+            {experiment.headline}
+          </h1>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{experiment.subhead}</p>
+          {/* The form sits below the hero and the copy; give every width a way down. */}
+          <a
+            href="#waitlist"
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-background transition-all hover:gap-3 hover:bg-accent-soft"
+          >
+            Join the waitlist <span aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+        {experiment.example ? <ExampleAlert example={experiment.example} /> : null}
+      </div>
 
-      <div className="mt-14 grid gap-12 md:grid-cols-[1fr_minmax(0,380px)]">
+      <div className="mt-20 grid grid-cols-1 gap-12 md:grid-cols-[1fr_minmax(0,380px)]">
         <div>
           <section>
             <h2 className="text-xl font-medium tracking-tight">The problem</h2>
