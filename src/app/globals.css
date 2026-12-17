@@ -193,3 +193,20 @@ h1 {
   font-weight: 700;
   letter-spacing: -0.032em;
 }
+
+/* ---------------------------------------------------------------
+   Preview sites (/p/<slug>). Each trade gets its own accent so the
+   template does not look like DevTom, or like the other trade.
+   --------------------------------------------------------------- */
+.trade-klima {
+  --t-accent: #0369a1;
+  --t-accent-strong: #075985;
+  --t-tint: #e0f2fe;
+  --t-ink: #0c2233;
+}
+.trade-pvc {
+  --t-accent: #15803d;
+  --t-accent-strong: #166534;
+  --t-tint: #dcfce7;
+  --t-ink: #10241a;
+}

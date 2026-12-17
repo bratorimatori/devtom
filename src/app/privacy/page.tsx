@@ -21,8 +21,8 @@ const sections = [
   {
     heading: "What is collected",
     body: [
-      "Only what you type into a form. The enquiry form takes your name, your email address, and optionally your company, an indicative budget range, whether you would like a mutual NDA, and the description of your project. A waitlist on a Lab page (devtom.co/lab) takes your email address, the option you picked, anything you type in the optional field, and the page that linked you there.",
-      "The main site has no analytics script, no advertising pixel and no third-party tracker. Lab pages use Vercel Web Analytics to count visits and waitlist signups per source. It sets no cookies and stores no personal data: visitors are counted with a hash that is discarded after 24 hours. No cookies are set anywhere on this site.",
+      "Only what you type into a form. The enquiry form takes your name, your email address, and optionally your company, an indicative budget range, whether you would like a mutual NDA, and the description of your project. A waitlist on a Lab page (devtom.co/lab) takes your email address, the option you picked, anything you type in the optional field, and the page that linked you there. The call-back form on a preview site (devtom.co/p) takes the phone number and the optional name you enter.",
+      "The main site has no analytics script, no advertising pixel and no third-party tracker. Lab pages and preview sites (devtom.co/p) use Vercel Web Analytics to count visits and form submissions. It sets no cookies and stores no personal data: visitors are counted with a hash that is discarded after 24 hours. No cookies are set anywhere on this site.",
     ],
   },
   {
